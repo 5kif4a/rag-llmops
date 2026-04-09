@@ -1,0 +1,50 @@
+[tool.poetry]
+name = "tracing"
+version = "0.1.0"
+description = "LLMOps RAG pipeline: Naive RAG + RAGAS + LangFuse + Agentic RAG"
+authors = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+# LLM & OpenAI
+openai = "^1.30"
+langchain = "^0.3"
+langchain-community = "^0.3"
+langchain-openai = "^0.2"
+langchain-chroma = "^0.2"
+
+# Vector DB
+chromadb = "^0.6"
+
+# PDF Parsing
+docling = "^2.0"
+
+# Evaluation
+ragas = "^0.2"
+datasets = "^3.0"
+
+# Tracing
+langfuse = "^2.0"
+
+# Agentic RAG
+langgraph = "^0.2"
+
+# UI
+gradio = "^5.0"
+
+# Utils
+tiktoken = "^0.7"
+pandas = "^2.0"
+numpy = "^1.26"
+python-dotenv = "^1.0"
+tqdm = "^4.0"
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^6.0"
+notebook = "^7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
